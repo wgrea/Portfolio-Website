@@ -12,7 +12,7 @@ const Index = () => {
   const vesperaProject = projects.find(p => p.id === "vespera");
 
   useEffect(() => {
-    document.title = "William Greaney - UX Engineer & Frontend Developer";
+    document.title = "William Greaney Portfolio";
     // ... meta description logic
   }, []);
 

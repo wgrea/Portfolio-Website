@@ -1,18 +1,33 @@
 // src/pages/CancelledProject.tsx
+// Add Sparkles and ExternalLink to your lucide-react import at the top:
+import { ArrowLeft, Zap, XCircle, Lightbulb, Target, Sparkles, ExternalLink } from "lucide-react";
+
 import { Link } from "react-router-dom";
-import { ArrowLeft, Zap, XCircle, Lightbulb, Target } from "lucide-react";
 import skillsplatformImage from "@/assets/project-skillsplatform.jpg";
 import boltNewScreenshot1 from "@/assets/bolt-new-screenshot1.png";
 import boltNewScreenshot2 from "@/assets/bolt-new-screenshot2.png";
 import staticSkillsModelImage from "@/assets/static-skills-model.png";
+import vibeosSpiritualSkillsImage from "@/assets/vibeos-spiritual-skills.png";
 
 const CancelledProject = () => {
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white dark:from-gray-900/50 py-12 px-4 sm:px-6">
       <div className="max-w-4xl mx-auto">
 
+        {/* Back Navigation */}
+        <div className="mb-8">
+          <Link
+            to="/projects"
+            className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
+          >
+            <ArrowLeft className="w-4 h-4" />
+            <span>Back to Projects</span>
+          </Link>
+        </div>
+
         {/* Header - Enhanced with Copilot's suggestion */}
         <div className="text-center mb-12">
+
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-orange-50 dark:bg-orange-900/20 rounded-full mb-4 mx-auto w-fit">
             <XCircle className="w-4 h-4 text-orange-600 dark:text-orange-400" />
             <span className="text-sm font-medium text-orange-700 dark:text-orange-300">Cancelled Project</span>
@@ -152,6 +167,47 @@ const CancelledProject = () => {
               </p>
             </div>
           </div>
+           {/* Evolution into VibeOS */}
+          <div className="mt-10 p-6 rounded-xl bg-gradient-to-r from-purple-50 to-cyan-50 dark:from-purple-900/20 dark:to-cyan-900/20 border border-purple-200 dark:border-purple-800/40">
+            <div className="flex items-center gap-2 mb-2">
+              <Sparkles className="w-5 h-5 text-purple-600 dark:text-purple-400" />
+              <h3 className="font-bold text-lg text-purple-900 dark:text-purple-200">
+                The Second Life: SkillsHub → VibeOS Spiritual Skills
+              </h3>
+            </div>
+            <p className="text-sm sm:text-base text-muted-foreground mb-4">
+              While SkillsHub failed as a standalone database-backed startup, its core information architecture survived. The skill-classification matrix—organizing practices across high-demand stability, high-order AI leverage, and high-turnover systems—later became the <strong>Spiritual Skills (Skills &amp; Philosophy)</strong> module inside my flagship mockup operating system, <strong>VibeOS</strong>.
+            </p>
+
+            {/* Screenshot of the live Spiritual Skills module */}
+            <div className="mb-5 overflow-hidden rounded-lg border border-purple-200/80 dark:border-purple-800/50 shadow-md">
+              <img
+                src={vibeosSpiritualSkillsImage}
+                alt="VibeOS Skills & Philosophy module showing the High-Demand Core Runtime Matrix"
+                className="w-full h-auto object-cover"
+              />
+            </div>
+
+            <div className="flex flex-wrap gap-4 text-sm font-medium">
+              <Link
+                to="/projects/vibeos"
+                className="text-purple-600 dark:text-purple-400 hover:underline inline-flex items-center gap-1"
+              >
+                <span>Read the VibeOS Case Study →</span>
+              </Link>
+              <a
+                href="https://vibeos.wgreaney0405.workers.dev/spiritual-skills/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-cyan-700 dark:text-cyan-400 hover:underline inline-flex items-center gap-1"
+              >
+                <span>Open Live VibeOS - Spiritual Skills page</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </div>
+
+
         </section>
 
         {/* 4. The big lesson - Enhanced with Copilot's philosophy */}

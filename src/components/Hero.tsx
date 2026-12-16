@@ -29,7 +29,7 @@ const Hero = () => {
         <div className="flex flex-col sm:flex-row gap-3 justify-center mb-6 sm:mb-8">
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-surface/80 border border-border/50 rounded-full text-sm">
             <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
-            Open to UX Engineer & Prototyping roles
+            Open to UX Engineer, Product Support & IT roles
           </div>
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-surface/80 border border-border/50 rounded-full text-sm">
             <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse" />
@@ -40,54 +40,73 @@ const Hero = () => {
 
         {/* CTA Buttons */}
         <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 mb-8">
-  {/* Primary Calls to Action */}
-  <Button
-    asChild
-    variant="hero"
-    size="lg"
-    className="group w-full sm:w-auto bg-gradient-to-r from-blue-500 to-teal-400 dark:from-blue-400 dark:to-teal-300 text-white shadow-lg shadow-blue-500/20 hover:shadow-blue-500/40 transition-all duration-300"
-  >
-    <a
-      href="/William_Greaney_Resume.pdf"
-      target="_blank"
-      rel="noopener noreferrer"
-      className="flex items-center justify-center"
-    >
-      Resume
-      <FileText className="w-4 h-4 ml-2 group-hover:scale-110 transition-transform duration-300" />
-    </a>
-  </Button>
+          {/* Primary Calls to Action */}
+          <Button
+            asChild
+            variant="hero"
+            size="lg"
+            className="group w-full sm:w-auto bg-gradient-to-r from-blue-500 to-teal-400 dark:from-blue-400 dark:to-teal-300 text-white shadow-lg shadow-blue-500/20 hover:shadow-blue-500/40 transition-all duration-300"
+          >
+            <a
+              href="/William_Greaney_UX_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center"
+            >
+              UX Resume
+              <FileText className="w-4 h-4 ml-2 group-hover:scale-110 transition-transform duration-300" />
+            </a>
+          </Button>
 
-  <Button
-    asChild
-    variant="hero"
-    size="lg"
-    className="group w-full sm:w-auto bg-gradient-to-r from-blue-500 to-teal-400 dark:from-blue-400 dark:to-teal-300 text-white shadow-lg shadow-blue-500/20 hover:shadow-blue-500/40 transition-all duration-300"
-  >
-    <Link to="/projects" className="flex items-center justify-center">
-      View Prototypes + Case Studies
-      <ArrowDown className="w-4 h-4 ml-2 group-hover:translate-y-1 transition-transform duration-300" />
-    </Link>
-  </Button>
+          {/* Secondary IT Resume CTA */}
+          <Button
+            asChild
+            variant="elegant"
+            size="lg"
+            className="group w-full sm:w-auto border border-border/50 hover:border-primary/50 hover:text-primary transition-all duration-300"
+          >
+            <a
+              href="/William_Greaney_IT_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center"
+            >
+              IT Resume
+              <FileText className="w-4 h-4 ml-2 group-hover:scale-110 transition-transform duration-300" />
+            </a>
+          </Button>
 
-  {/* Secondary Navigation */}
-  {[
-    { label: "About", href: "/about" },
-    { label: "Contact", href: "/contact" },
-  ].map(({ label, href }) => (
-    <Button
-      key={label}
-      asChild
-      variant="elegant"
-      size="lg"
-      className="group w-full sm:w-auto border border-border/50 hover:border-primary/50 hover:text-primary transition-all duration-300"
-    >
-      <Link to={href} className="flex items-center justify-center">
-        {label}
-      </Link>
-    </Button>
-  ))}
-</div>
+          <Button
+            asChild
+            variant="hero"
+            size="lg"
+            className="group w-full sm:w-auto bg-gradient-to-r from-blue-500 to-teal-400 dark:from-blue-400 dark:to-teal-300 text-white shadow-lg shadow-blue-500/20 hover:shadow-blue-500/40 transition-all duration-300"
+          >
+            <Link to="/projects" className="flex items-center justify-center">
+              View Prototypes + Case Studies
+              <ArrowDown className="w-4 h-4 ml-2 group-hover:translate-y-1 transition-transform duration-300" />
+            </Link>
+          </Button>
+
+          {/* Secondary Navigation */}
+          {[
+            { label: "About", href: "/about" },
+            { label: "Contact", href: "/contact" },
+          ].map(({ label, href }) => (
+            <Button
+              key={label}
+              asChild
+              variant="elegant"
+              size="lg"
+              className="group w-full sm:w-auto border border-border/50 hover:border-primary/50 hover:text-primary transition-all duration-300"
+            >
+              <Link to={href} className="flex items-center justify-center">
+                {label}
+              </Link>
+            </Button>
+          ))}
+        </div>
+
 
 {/* Skills */}
 <section aria-label="Core focus areas" className="flex flex-wrap justify-center gap-2 sm:gap-3 mb-8">
