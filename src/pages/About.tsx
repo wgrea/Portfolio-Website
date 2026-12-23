@@ -7,14 +7,14 @@ const About = () => {
   const { ref, isVisible } = useScrollAnimation(0.1);
 
   const skills = [
-    "Prototyping", "UX-First Workflows", "Cultural UX", "Semantic Systems",
-    "Information Architecture", "React", "TypeScript", "SvelteKit",
-    "Tailwind", "Figma", "Async Workflows", "Problem Framing"
+    "Information Architecture", "Design Systems", "UX-First Prototyping", "State Management",
+    "Interaction Design", "React", "TypeScript", "SvelteKit",
+    "Three.js", "HTMX", "Tailwind CSS", "Async Workflows"
   ];
 
   const tools = [
-    "Figma", "FigJam", "DeepSeek", "Perplexity", "Claude", "Gemini", "Copilot",
-    "shadcn/ui", "Vite", "Netlify", "GitHub Issues"
+    "Figma", "FigJam", "GitHub Copilot", "Gemini", "Claude",
+    "shadcn/ui", "Radix UI", "Vite", "Netlify", "GitHub"
   ];
 
   return (
@@ -28,11 +28,11 @@ const About = () => {
         {/* Header */}
         <div className={`text-center mb-12 sm:mb-16 animate-on-scroll ${isVisible ? 'visible' : ''}`}>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6 bg-gradient-to-r from-blue-500 to-teal-400 dark:from-blue-400 dark:to-teal-300 bg-clip-text text-transparent">
-            UX Engineer & Prototype Specialist
+            UX Engineer & Information Architect
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-2">
-            I design problem-first tools and cultural UX systems using "less is more" curation, 
-            semantic structure, and non-linear navigation.
+            I design problem-first tools, spatial interfaces, and component-driven systems using 
+            schema-first architecture, comparative signals, and low-friction navigation.
           </p>
         </div>
 
@@ -56,32 +56,32 @@ const About = () => {
             {/* Core Positioning */}
             <div className="leading-relaxed text-muted-foreground space-y-5">
               <p className="text-sm sm:text-base">
-                I'm a UX‑driven designer focused on clarity, semantics, and cultural context. 
-                My process centers on building tools that make complex systems approachable.
+                I'm a Computer Science-trained UX Engineer focused on structural clarity, state transitions, 
+                and component architecture. My process centers on building tools that make complex decisions approachable.
               </p>
 
               <p className="text-sm sm:text-base">
-                I design tools like <strong>Echotrip</strong> — a work‑abroad planner that cuts through 
-                scattered visa rules, vague costs, and endless destinations using curated flows 
-                and non‑linear navigation.
+                I build decision engines like <strong>EchoGlaze</strong> — an evolution of my earlier travel planner 
+                that replaces volatile cost estimates and cluttered pages with clean Information Architecture, 
+                comparative signals, and likelihood-based filtering.
               </p>
 
               <p className="text-sm sm:text-base">
-                I also build cultural UX systems like <strong>Vespera</strong>, a global etiquette and 
-                nightlife explorer designed with a UX‑first workflow. It focuses on emotional readability, 
-                safety expectations, and cultural nuance — the parts of UX that AI tools can't automate.
+                I also build spatial and cultural systems like <strong>VibeOS</strong>, a lightweight 3D aesthetic catalog 
+                built with Three.js and HTMX without static media bloat, and <strong>Vespera</strong>, a global etiquette 
+                and social-spaces database focused on safety expectations and structural readability.
               </p>
 
               <p className="text-sm sm:text-base">
-                I learn by shipping complete projects, refining semantic systems, and iterating based on 
-                real‑world feedback while balancing part‑time work.
+                I learn by shipping complete, functional prototypes, tightening my FigJam-to-code feedback loops, 
+                and iterating based on real-world constraints while balancing part-time operations work.
               </p>
 
               <div className="mt-6 p-5 bg-blue-100/40 dark:bg-blue-800/10 rounded-lg border-l-4 border-blue-400">
                 <p className="text-sm sm:text-base text-blue-800 dark:text-blue-300 italic text-balance">
-                  "Working part‑time gave me something rare in tech: pacing. It let me slow down, think clearly, 
-                  and prioritize structure over speed. That's why Vespera, Echotrip, and even my cancelled project 
-                  became clarity‑first systems instead of rushed MVPs."
+                  "Working part-time gave me something rare in tech: pacing. It let me slow down, think clearly, 
+                  and prioritize structure over speed. That's why EchoGlaze, Vespera, and VibeOS became 
+                  clarity-first systems instead of rushed MVPs."
                 </p>
               </div>
             </div>
@@ -93,35 +93,23 @@ const About = () => {
                   <GraduationCap className="w-6 h-6 text-green-600 dark:text-green-400" />
                 </div>
                 <div>
-                  <h4 className="font-semibold">Foundations</h4>
-                  <p className="text-xs text-muted-foreground">2022 – Spring 2025</p>
+                  <h4 className="font-semibold">Computer Science Foundations</h4>
+                  <p className="text-xs text-muted-foreground">North Central College • 2021 – May 2025</p>
                 </div>
               </div>
 
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <div className="w-1 h-1 bg-green-500 rounded-full mt-2"></div>
-                  <span>Algorithms, data structures, COAD, and operating systems</span>
+                  <span>B.A. in Computer Science: Data Structures, Algorithms, Databases, Linux, and Operating Systems</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <div className="w-1 h-1 bg-green-500 rounded-full mt-2"></div>
-                  <span>First coding class: HTML → CSS (language learning game)</span>
+                  <span>Built full-stack web applications and interactive browser games using HTML, CSS, and JavaScript</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <div className="w-1 h-1 bg-green-500 rounded-full mt-2"></div>
-                  <span>Second coding class: JavaScript fundamentals</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <div className="w-1 h-1 bg-green-500 rounded-full mt-2"></div>
-                  <span>Web Apps course: Blackjack (second major JS class)</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <div className="w-1 h-1 bg-green-500 rounded-full mt-2"></div>
-                  <span>MingleMap (senior capstone) built with HTML/CSS/JS</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <div className="w-1 h-1 bg-green-500 rounded-full mt-2"></div>
-                  <span>First awareness of UI/UX near graduation</span>
+                  <span>Engineered MingleMap (senior capstone) and discovered UI/UX and human-centered design</span>
                 </li>
               </ul>
             </div>
@@ -133,7 +121,7 @@ const About = () => {
                   <Cpu className="w-6 h-6 text-blue-600 dark:text-blue-400" />
                 </div>
                 <div>
-                  <h4 className="font-semibold">Modern Tooling</h4>
+                  <h4 className="font-semibold">Modern Frontend & Systems</h4>
                   <p className="text-xs text-muted-foreground">Summer – Fall 2025</p>
                 </div>
               </div>
@@ -141,27 +129,15 @@ const About = () => {
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <div className="w-1 h-1 bg-blue-500 rounded-full mt-2"></div>
-                  <span>Adopted React, SvelteKit, and TypeScript</span>
+                  <span>Adopted React, SvelteKit, TypeScript, and Tailwind CSS for component-driven UI</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <div className="w-1 h-1 bg-blue-500 rounded-full mt-2"></div>
-                  <span>Rebuilt academic projects with modern stacks</span>
+                  <span>Implemented 8-point grid architectures, design tokens, and accessible state transitions</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <div className="w-1 h-1 bg-blue-500 rounded-full mt-2"></div>
-                  <span>Learned component systems & design tokens</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <div className="w-1 h-1 bg-blue-500 rounded-full mt-2"></div>
-                  <span>Lovable versions of MingleMap and other projects</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <div className="w-1 h-1 bg-blue-500 rounded-full mt-2"></div>
-                  <span>Started exploring UX as a career path while preparing to apply</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <div className="w-1 h-1 bg-blue-500 rounded-full mt-2"></div>
-                  <span>Generated the early SkillsHub MVP (later retired)</span>
+                  <span>Launched Vespera and V1 of EchoTrip while testing AI-assisted prototyping workflows</span>
                 </li>
               </ul>
             </div>
@@ -173,39 +149,34 @@ const About = () => {
                   <Layers className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <h4 className="font-semibold">UX‑First Prototyping</h4>
-                  <p className="text-xs text-blue-700 dark:text-blue-300">Late 2025 – Present</p>
+                  <h4 className="font-semibold">IA-First & Spatial Prototyping</h4>
+                  <p className="text-xs text-blue-700 dark:text-blue-300">2026 – Present</p>
                 </div>
               </div>
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <div className="w-1 h-1 bg-blue-600 rounded-full mt-2"></div>
-                  <span>Built Echotrip using curated flows & async‑fit navigation</span>
+                  <span>Redesigned EchoTrip into EchoGlaze, streamlining schemas into a likelihood-based decision engine</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <div className="w-1 h-1 bg-blue-600 rounded-full mt-2"></div>
-                  <span>Developed Vespera: cultural UX, semantic systems, safety UX</span>
+                  <span>Built VibeOS with Three.js and HTMX, replacing heavy media files with interactive 3D scenes</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <div className="w-1 h-1 bg-blue-600 rounded-full mt-2"></div>
-                  <span>FigJam ↔ Code loops for UX‑first prototyping</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <div className="w-1 h-1 bg-blue-600 rounded-full mt-2"></div>
-                  <span>Production‑ready deployments & real‑world iteration</span>
+                  <span>Refined tight FigJam ↔ Code loops to protect Developer Experience (DX) and UI clarity</span>
                 </li>
               </ul>
             </div>
-
             {/* Design Philosophy */}
             <div className="p-6 bg-surface/50 rounded-xl border border-border/50 space-y-4">
               <h3 className="text-xl font-semibold text-foreground">Design Philosophy</h3>
               <ul className="text-sm text-muted-foreground space-y-2">
-                <li>• <strong>Problem-first</strong>: I design from constraints, not features.</li>
-                <li>• <strong>Cultural context</strong>: Tools should respect local norms, safety expectations, and emotional readability.</li>
-                <li>• <strong>UX-first prototyping</strong>: Meaning and structure come before UI polish.</li>
-                <li>• <strong>Semantic systems</strong>: Clear, scalable structures that reduce cognitive load.</li>
-                <li>• <strong>Async-fit workflows</strong>: Tools built for remote, global users.</li>
+                <li>• <strong>Problem-first</strong>: I design from structural constraints, not feature checklists.</li>
+                <li>• <strong>Information Architecture as leverage</strong>: Clear schemas and comparative signals eliminate unnecessary UI clutter.</li>
+                <li>• <strong>UX-first prototyping</strong>: Meaning, state flow, and structure come before visual polish.</li>
+                <li>• <strong>Developer Experience protects UX</strong>: Maintainable codebases lead to faster, cleaner user interfaces.</li>
+                <li>• <strong>Async-fit workflows</strong>: Tools built for clarity, self-direction, and remote collaboration.</li>
               </ul>
             </div>
 
@@ -214,12 +185,16 @@ const About = () => {
               <h3 className="text-xl font-semibold text-foreground">Independent UX Engineering Work</h3>
               <div className="space-y-3 text-sm text-muted-foreground">
                 <p>
-                  <strong>Vespera (2026)</strong> — UX-first cultural explorer built with SvelteKit. 
-                  Focused on semantic systems, safety UX, and global etiquette modeling.
+                  <strong>VibeOS (2026)</strong> — Interactive 3D web app built with Three.js and HTMX that catalogs 
+                  visual aesthetics through custom spatial scenes and first-person navigation without static image assets.
                 </p>
                 <p>
-                  <strong>Echotrip (2025–2026)</strong> — Work-abroad planner using curated flows, 
-                  async-fit navigation, and real-time cost logic.
+                  <strong>EchoGlaze (2025–2026)</strong> — Remote-work decision engine built with SvelteKit and TypeScript, 
+                  using Information Architecture and probability signals to simplify relocation and travel logistics.
+                </p>
+                <p>
+                  <strong>Vespera (2025)</strong> — UX-first global drinks and social-spaces explorer built with SvelteKit, 
+                  focusing on semantic systems, cultural context, and safety readability.
                 </p>
               </div>
             </div>
@@ -231,41 +206,36 @@ const About = () => {
               {/* Tech roles */}
               <div>
                 <h4 className="text-lg font-medium text-card-foreground mb-1">AI Agent Engineer Intern · BCAMP</h4>
-                <p className="text-sm text-muted-foreground">Apr 2025 · Remote · San Francisco, CA</p>
-                <p className="text-sm mt-1">Developed AI agent prototypes using Python and data engineering principles.</p>
+                <p className="text-sm text-muted-foreground">Apr – May 2025 · Remote · San Francisco, CA</p>
+                <p className="text-sm mt-1">Engineered Python-based AI agent prototypes and structured workflows for rapid iteration.</p>
               </div>
 
               <div>
                 <h4 className="text-lg font-medium text-card-foreground mb-1">Founder · Startery X Antler</h4>
-                <p className="text-sm text-muted-foreground">May–Jun 2025 · Remote</p>
-                <p className="text-sm mt-1">Built SkillsHub MVP using agile development and AI-driven tools.</p>
+                <p className="text-sm text-muted-foreground">May – Jun 2025 · Remote</p>
+                <p className="text-sm mt-1">Built the SkillsHub platform MVP using agile prototyping and AI-assisted development tools.</p>
               </div>
 
               {/* Non-tech roles */}
               <div className="pt-4 mt-4 border-t border-border/50">
                 <h4 className="text-lg font-medium text-card-foreground mb-2">Customer-Facing & Operations</h4>
-                <div className="space-y-2 text-sm">
+                <div className="space-y-3 text-sm">
                   <div>
-                    <strong>Meat & Seafood Wrapper</strong> · Jewel-Osco (Current)<br/>
+                    <strong>Meat & Seafood Clerk</strong> · Jewel-Osco (Current)<br/>
                     <span className="text-muted-foreground">
-                      Customer orders → <strong>Product discovery UX</strong>, 
-                      finding items → <strong>Navigation flows</strong>, 
-                      cleaning → <strong>Detail orientation</strong>
+                      Developed fast situational tracking, real-time customer communication, inventory navigation, and strict sanitation compliance in a high-volume environment.
                     </span>
                   </div>
                   <div>
-                    <strong>Amusement Ride Assistant</strong> · Bengkstens<br/>
+                    <strong>Amusement Ride Assistant</strong> · Bengkstons<br/>
                     <span className="text-muted-foreground">
-                      Height/safety checks → <strong>Rule enforcement UX</strong>, 
-                      instructions → <strong>Clear communication</strong>, 
-                      safe exits → <strong>Risk prevention</strong>
+                      Practiced real-time risk communication, safety protocol enforcement, clear guest instructions, and crowd flow management.
                     </span>
                   </div>
                   <div>
                     <strong>Facilities Custodian</strong> · Summer School<br/>
                     <span className="text-muted-foreground">
-                      Furniture cleaning → <strong>Systems maintenance</strong>, 
-                      moving → <strong>Process optimization</strong>
+                      Maintained organized spaces through systematic maintenance and efficient room-turnover workflows.
                     </span>
                   </div>
                 </div>
@@ -303,15 +273,13 @@ const About = () => {
               </div>
             </div>
 
-            {/* Removed: What I'm Working On */}
-
           </div>
         </div>
       </div>
 
       {/* Footer */}
-      <footer className="bg-surface/50 border-t border-border/50 py-12 px-6">
-        <p className="text-sm text-muted-foreground">
+      <footer className="bg-surface/50 border-t border-border/50 py-12 px-6 mt-16">
+        <p className="text-sm text-muted-foreground text-center">
           © 2026 William Greaney. All rights reserved. Built with React, TypeScript, and Tailwind CSS.
         </p>
       </footer>
