@@ -3,3 +3,7 @@ npm run dev
 git remote set-url origin https://github.com/wgrea/Portfolio-Website.git
 git fetch origin
 git reset --soft origin/main
+
+git add -A
+git commit -m "update description"
+git push -u origin main
